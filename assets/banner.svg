@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1020"/>
+      <stop offset="50%" stop-color="#111936"/>
+      <stop offset="100%" stop-color="#0d1526"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#c084fc"/>
+    </linearGradient>
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="1" opacity="0.5"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#grid)"/>
+
+  <!-- Animated Orbs -->
+  <circle cx="220" cy="90" r="160" fill="url(#orb1)">
+    <animate attributeName="cx" values="220;280;220" dur="10s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="90;130;90" dur="10s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="980" cy="230" r="180" fill="url(#orb2)">
+    <animate attributeName="cx" values="980;920;980" dur="12s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="230;190;230" dur="12s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Animated Token Flow Lines -->
+  <path d="M 40 260 Q 300 210 600 250 T 1160 220" fill="none" stroke="url(#accentGrad)" stroke-width="1.5" stroke-dasharray="6 8" opacity="0.35">
+    <animate attributeName="stroke-dashoffset" from="0" to="-56" dur="4s" repeatCount="indefinite"/>
+  </path>
+
+  <!-- Floating Feature Pills (Background Layer) -->
+  <g opacity="0.85">
+    <g transform="translate(80, 235)">
+      <animateTransform attributeName="transform" type="translate" values="80,235; 80,227; 80,235" dur="4.5s" repeatCount="indefinite"/>
+      <rect width="130" height="32" rx="16" fill="#1e293b" stroke="#38bdf8" stroke-width="1" opacity="0.9"/>
+      <text x="65" y="21" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#38bdf8" text-anchor="middle">OAuth 2.1 / OIDC</text>
+    </g>
+    <g transform="translate(230, 245)">
+      <animateTransform attributeName="transform" type="translate" values="230,245; 230,237; 230,245" dur="5.2s" repeatCount="indefinite"/>
+      <rect width="145" height="32" rx="16" fill="#1e293b" stroke="#818cf8" stroke-width="1" opacity="0.9"/>
+      <text x="72.5" y="21" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#818cf8" text-anchor="middle">RBAC / ABAC / ReBAC</text>
+    </g>
+    <g transform="translate(835, 245)">
+      <animateTransform attributeName="transform" type="translate" values="835,245; 835,237; 835,245" dur="4.8s" repeatCount="indefinite"/>
+      <rect width="130" height="32" rx="16" fill="#1e293b" stroke="#c084fc" stroke-width="1" opacity="0.9"/>
+      <text x="65" y="21" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#c084fc" text-anchor="middle">Policy-as-Code</text>
+    </g>
+    <g transform="translate(985, 235)">
+      <animateTransform attributeName="transform" type="translate" values="985,235; 985,227; 985,235" dur="5.5s" repeatCount="indefinite"/>
+      <rect width="135" height="32" rx="16" fill="#1e293b" stroke="#34d399" stroke-width="1" opacity="0.9"/>
+      <text x="67.5" y="21" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#34d399" text-anchor="middle">Zero-Trust mTLS</text>
+    </g>
+  </g>
+
+  <!-- Foreground Title & Subtitle (Cleanly in Foreground) -->
+  <text x="600" y="135" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="46" font-weight="800" fill="#ffffff" text-anchor="middle" letter-spacing="-0.5">
+    Awesome API Access Management
+  </text>
+  <rect x="440" y="155" width="320" height="4" rx="2" fill="url(#accentGrad)"/>
+  <text x="600" y="192" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#cbd5e1" text-anchor="middle">
+    Curated SaaS Platforms &amp; Open-Source Authorization Engines
+  </text>
+</svg>

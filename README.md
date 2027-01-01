@@ -1,3 +1,5 @@
+![Awesome API Access Management Banner](assets/banner.svg)
+
 # Awesome API Access Management
 
 ## Top API Access Management & Zero-Trust Authorization Ecosystem
