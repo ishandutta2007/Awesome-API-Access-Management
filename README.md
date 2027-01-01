@@ -1,18 +1,12 @@
-# Awesome-API-Access-Management
+# Awesome API Access Management
 
-## Top API Access Management Ecosystem
+## Top API Access Management & Zero-Trust Authorization Ecosystem
 
-
-
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
-
-*Focused on API Authentication & Authorization, OAuth 2.1 / OIDC Token Enforcement, Policy-as-Code (RBAC/ABAC/ReBAC) & Zero-Trust API Gateways*  
-
+**Curated List of Enterprise SaaS Platforms & Open-Source GitHub Projects**  
+*Focused on API Authentication & Authorization, OAuth 2.1 / OIDC Token Enforcement, Policy-as-Code (RBAC / ABAC / ReBAC), and Zero-Trust API Gateways*  
 **Last updated: January 2027**
 
-
-
-This repository tracks notable **SaaS platforms** and **open-source projects** for **API Access Management**. These tools enforce OAuth 2.1, OpenID Connect (OIDC), mutual TLS (mTLS), and fine-grained authorization policies (RBAC, ABAC, and Zanzibar-style ReBAC) at the API gateway, service mesh, and microservice layers to protect REST, GraphQL, gRPC, and MCP endpoints.
+This repository tracks the leading **SaaS platforms** and **open-source projects** for **API Access Management** and **API Security**. These tools enforce OAuth 2.1, OpenID Connect (OIDC), mutual TLS (mTLS), and fine-grained authorization policies (RBAC, ABAC, and Zanzibar-style ReBAC) at the API gateway, service mesh, and microservice layers to protect REST, GraphQL, gRPC, and MCP endpoints.
 
 
 
