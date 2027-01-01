@@ -168,3 +168,13 @@ Star the repo if you find it useful!
 **Made for API security architects, IAM engineers, platform teams, and open-source builders.**  
 
 Let's make API authentication and authorization more standardized, fine-grained, and zero-trust.
+
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-API-Access-Management&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-API-Access-Management&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring **Awesome API Access Management**! If you found this curated list helpful, please consider **starring**, **forking**, and **sharing** this repository with your team and community.
+
+☕ **Buy me a coffee / Sponsor:** [Support on GitHub Sponsors](https://github.com/sponsors/ishandutta2007)
