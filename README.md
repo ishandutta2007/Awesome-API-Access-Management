@@ -65,65 +65,65 @@ The global API management and access security market is estimated at **$8B–$10
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[Kong Gateway (Open-Source)](https://github.com/Kong/kong)** [![GitHub stars](https://img.shields.io/github/stars/Kong/kong?style=social&color=white)](https://github.com/Kong/kong/stargazers)  
+- **[Kong Gateway (Open-Source)](https://github.com/Kong/kong)** [![GitHub_Stars](https://img.shields.io/github/stars/Kong/kong?style=social&color=white)](https://github.com/Kong/kong/stargazers)  
   Cloud-native, high-performance open-source API gateway featuring extensible authentication, JWT, ACL, key-auth, rate-limiting, and mTLS security plugins.
 
-- **[Keycloak](https://github.com/keycloak/keycloak)** [![GitHub stars](https://img.shields.io/github/stars/keycloak/keycloak?style=social&color=white)](https://github.com/keycloak/keycloak/stargazers)  
+- **[Keycloak](https://github.com/keycloak/keycloak)** [![GitHub_Stars](https://img.shields.io/github/stars/keycloak/keycloak?style=social&color=white)](https://github.com/keycloak/keycloak/stargazers)  
   CNCF open-source Identity and Access Management (IAM) server offering full OAuth 2.0, OIDC, UMA 2.0 fine-grained authorization services, token exchange, and centralized RBAC.
 
-- **[Authelia](https://github.com/authelia/authelia)** [![GitHub stars](https://img.shields.io/github/stars/authelia/authelia?style=social&color=white)](https://github.com/authelia/authelia/stargazers)  
+- **[Authelia](https://github.com/authelia/authelia)** [![GitHub_Stars](https://img.shields.io/github/stars/authelia/authelia?style=social&color=white)](https://github.com/authelia/authelia/stargazers)  
   Lightweight, self-hosted authentication and authorization server providing OpenID Connect 1.0 provider capabilities, 2FA/WebAuthn, and granular access control rules for reverse proxies.
 
-- **[Authentik](https://github.com/goauthentik/authentik)** [![GitHub stars](https://img.shields.io/github/stars/goauthentik/authentik?style=social&color=white)](https://github.com/goauthentik/authentik/stargazers)  
+- **[Authentik](https://github.com/goauthentik/authentik)** [![GitHub_Stars](https://img.shields.io/github/stars/goauthentik/authentik?style=social&color=white)](https://github.com/goauthentik/authentik/stargazers)  
   Open-source, self-hosted identity provider supporting OAuth2/OIDC, proxy forward-auth, dynamic policy bindings, and custom authentication flows for APIs and applications.
 
-- **[Casbin](https://github.com/casbin/casbin)** [![GitHub stars](https://img.shields.io/github/stars/casbin/casbin?style=social&color=white)](https://github.com/casbin/casbin/stargazers)  
+- **[Casbin](https://github.com/casbin/casbin)** [![GitHub_Stars](https://img.shields.io/github/stars/casbin/casbin?style=social&color=white)](https://github.com/casbin/casbin/stargazers)  
   Versatile open-source authorization library supporting ACL, RBAC, ABAC, and ReBAC models across Go, Java, Node.js, Python, Rust, and .NET API backends.
 
-- **[Ory Hydra](https://github.com/ory/hydra)** [![GitHub stars](https://img.shields.io/github/stars/ory/hydra?style=social&color=white)](https://github.com/ory/hydra/stargazers)  
+- **[Ory Hydra](https://github.com/ory/hydra)** [![GitHub_Stars](https://img.shields.io/github/stars/ory/hydra?style=social&color=white)](https://github.com/ory/hydra/stargazers)  
   OpenID Certified, cloud-native OAuth 2.1 and OpenID Connect server written in Go, engineered for high-throughput API token issuance and zero-trust microservice authentication.
 
-- **[Apache APISIX](https://github.com/apache/apisix)** [![GitHub stars](https://img.shields.io/github/stars/apache/apisix?style=social&color=white)](https://github.com/apache/apisix/stargazers)  
+- **[Apache APISIX](https://github.com/apache/apisix)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/apisix?style=social&color=white)](https://github.com/apache/apisix/stargazers)  
   Dynamic, real-time, high-performance CNCF/Apache API gateway offering built-in OIDC, Keycloak, Casbin, OPA, JWT, and HMAC authentication/authorization plugins.
 
-- **[ZITADEL](https://github.com/zitadel/zitadel)** [![GitHub stars](https://img.shields.io/github/stars/zitadel/zitadel?style=social&color=white)](https://github.com/zitadel/zitadel/stargazers)  
+- **[ZITADEL](https://github.com/zitadel/zitadel)** [![GitHub_Stars](https://img.shields.io/github/stars/zitadel/zitadel?style=social&color=white)](https://github.com/zitadel/zitadel/stargazers)  
   Turnkey, cloud-native open-source identity infrastructure with built-in OIDC/OAuth2, multi-tenancy, and audit trails.
 
-- **[Open Policy Agent (OPA)](https://github.com/open-policy-agent/opa)** [![GitHub stars](https://img.shields.io/github/stars/open-policy-agent/opa?style=social&color=white)](https://github.com/open-policy-agent/opa/stargazers)  
+- **[Open Policy Agent (OPA)](https://github.com/open-policy-agent/opa)** [![GitHub_Stars](https://img.shields.io/github/stars/open-policy-agent/opa?style=social&color=white)](https://github.com/open-policy-agent/opa/stargazers)  
   CNCF graduated general-purpose policy-as-code engine (Rego) widely deployed as an API gateway/Envoy external authorizer for context-aware RBAC and ABAC decisions.
 
-- **[Tyk Gateway (Open-Source)](https://github.com/TykTechnologies/tyk)** [![GitHub stars](https://img.shields.io/github/stars/TykTechnologies/tyk?style=social&color=white)](https://github.com/TykTechnologies/tyk/stargazers)  
+- **[Tyk Gateway (Open-Source)](https://github.com/TykTechnologies/tyk)** [![GitHub_Stars](https://img.shields.io/github/stars/TykTechnologies/tyk?style=social&color=white)](https://github.com/TykTechnologies/tyk/stargazers)  
   Lightweight, open-source Go-based API gateway supporting OAuth2, JWT, OpenID Connect, mutual TLS, and custom JavaScript/Python/gRPC middleware plugins.
 
-- **[SpiceDB](https://github.com/authzed/spicedb)** [![GitHub stars](https://img.shields.io/github/stars/authzed/spicedb?style=social&color=white)](https://github.com/authzed/spicedb/stargazers)  
+- **[SpiceDB](https://github.com/authzed/spicedb)** [![GitHub_Stars](https://img.shields.io/github/stars/authzed/spicedb?style=social&color=white)](https://github.com/authzed/spicedb/stargazers)  
   Open-source, horizontally scalable permissions database modeled on Google Zanzibar for computing real-time, relationship-driven API access decisions.
 
-- **[OpenFGA](https://github.com/openfga/openfga)** [![GitHub stars](https://img.shields.io/github/stars/openfga/openfga?style=social&color=white)](https://github.com/openfga/openfga/stargazers)  
+- **[OpenFGA](https://github.com/openfga/openfga)** [![GitHub_Stars](https://img.shields.io/github/stars/openfga/openfga?style=social&color=white)](https://github.com/openfga/openfga/stargazers)  
   CNCF-incubating, Zanzibar-inspired fine-grained authorization engine combining Relationship-Based Access Control (ReBAC) and ABAC for low-latency API permission checks.
 
-- **[Pomerium](https://github.com/pomerium/pomerium)** [![GitHub stars](https://img.shields.io/github/stars/pomerium/pomerium?style=social&color=white)](https://github.com/pomerium/pomerium/stargazers)  
+- **[Pomerium](https://github.com/pomerium/pomerium)** [![GitHub_Stars](https://img.shields.io/github/stars/pomerium/pomerium?style=social&color=white)](https://github.com/pomerium/pomerium/stargazers)  
   Open-source identity-aware access proxy enforcing continuous OIDC authentication, device posture checks, and context-aware authorization for internal APIs and web services.
 
-- **[Cerbos (Open-Source)](https://github.com/cerbos/cerbos)** [![GitHub stars](https://img.shields.io/github/stars/cerbos/cerbos?style=social&color=white)](https://github.com/cerbos/cerbos/stargazers)  
+- **[Cerbos (Open-Source)](https://github.com/cerbos/cerbos)** [![GitHub_Stars](https://img.shields.io/github/stars/cerbos/cerbos?style=social&color=white)](https://github.com/cerbos/cerbos/stargazers)  
   Stateless, self-hosted Policy Decision Point (PDP) enabling decoupled, human-readable YAML authorization policies (RBAC/ABAC) for REST, GraphQL, and gRPC APIs.
 
-- **[Ory Oathkeeper](https://github.com/ory/oathkeeper)** [![GitHub stars](https://img.shields.io/github/stars/ory/oathkeeper?style=social&color=white)](https://github.com/ory/oathkeeper/stargazers)  
+- **[Ory Oathkeeper](https://github.com/ory/oathkeeper)** [![GitHub_Stars](https://img.shields.io/github/stars/ory/oathkeeper?style=social&color=white)](https://github.com/ory/oathkeeper/stargazers)  
   Identity and Access Proxy (IAP) that authenticates, authorizes, and mutates incoming HTTP/API requests into verified JSON Web Tokens (JWTs) before forwarding to upstream services.
 
-- **[Cedar Policy (AWS)](https://github.com/cedar-policy/cedar)** [![GitHub stars](https://img.shields.io/github/stars/cedar-policy/cedar?style=social&color=white)](https://github.com/cedar-policy/cedar/stargazers)  
+- **[Cedar Policy (AWS)](https://github.com/cedar-policy/cedar)** [![GitHub_Stars](https://img.shields.io/github/stars/cedar-policy/cedar?style=social&color=white)](https://github.com/cedar-policy/cedar/stargazers)  
   Open-source, formally verifiable authorization policy language and evaluation engine built for expressive, fast, and auditable API permission checks.
 
-- **[Gravitee Access Management & Gateway](https://github.com/gravitee-io/gravitee-api-management)** [![GitHub stars](https://img.shields.io/github/stars/gravitee-io/gravitee-api-management?style=social&color=white)](https://github.com/gravitee-io/gravitee-api-management/stargazers)  
+- **[Gravitee Access Management & Gateway](https://github.com/gravitee-io/gravitee-api-management)** [![GitHub_Stars](https://img.shields.io/github/stars/gravitee-io/gravitee-api-management?style=social&color=white)](https://github.com/gravitee-io/gravitee-api-management/stargazers)  
   Open-source OAuth2/OIDC authorization server and API gateway providing centralized identity brokering, multi-factor authentication, and granular API security policies.
 
 ### 🚀 Additional Strong Open-Source Options
 
-- **[Envoy Proxy (`ext_authz`)](https://github.com/envoyproxy/envoy)** [![GitHub stars](https://img.shields.io/github/stars/envoyproxy/envoy?style=social&color=white)](https://github.com/envoyproxy/envoy/stargazers) — Cloud-native L7 API edge/mesh proxy with native gRPC/HTTP external authorization filters.
-- **[Dex](https://github.com/dexidp/dex)** [![GitHub stars](https://img.shields.io/github/stars/dexidp/dex?style=social&color=white)](https://github.com/dexidp/dex/stargazers) — Federated OpenID Connect (OIDC) provider that acts as a portal to other identity providers.
-- **[Casdoor](https://github.com/casdoor/casdoor)** [![GitHub stars](https://img.shields.io/github/stars/casdoor/casdoor?style=social&color=white)](https://github.com/casdoor/casdoor/stargazers) — UI-first Identity and Access Management (IAM) / SSO platform based on OAuth 2.0, OIDC, SAML, and Casbin.
-- **[Permit.io OPAL](https://github.com/permitio/opal)** [![GitHub stars](https://img.shields.io/github/stars/permitio/opal?style=social&color=white)](https://github.com/permitio/opal/stargazers) — Real-time policy and data administration synchronizing distributed OPA and Cedar instances across API gateways.
-- **[KrakenD](https://github.com/krakend/krakend-ce)** [![GitHub stars](https://img.shields.io/github/stars/krakend/krakend-ce?style=social&color=white)](https://github.com/krakend/krakend-ce/stargazers) — Stateless, ultra-fast open-source API gateway supporting JWT validation, JWK rotation, and claim-based routing.
-- **[SPIFFE / SPIRE](https://github.com/spiffe/spire)** [![GitHub stars](https://img.shields.io/github/stars/spiffe/spire?style=social&color=white)](https://github.com/spiffe/spire/stargazers) — Cryptographic workload identity attestation enabling secretless mTLS service-to-service API authentication.
+- **[Envoy Proxy (`ext_authz`)](https://github.com/envoyproxy/envoy)** [![GitHub_Stars](https://img.shields.io/github/stars/envoyproxy/envoy?style=social&color=white)](https://github.com/envoyproxy/envoy/stargazers) — Cloud-native L7 API edge/mesh proxy with native gRPC/HTTP external authorization filters.
+- **[Dex](https://github.com/dexidp/dex)** [![GitHub_Stars](https://img.shields.io/github/stars/dexidp/dex?style=social&color=white)](https://github.com/dexidp/dex/stargazers) — Federated OpenID Connect (OIDC) provider that acts as a portal to other identity providers.
+- **[Casdoor](https://github.com/casdoor/casdoor)** [![GitHub_Stars](https://img.shields.io/github/stars/casdoor/casdoor?style=social&color=white)](https://github.com/casdoor/casdoor/stargazers) — UI-first Identity and Access Management (IAM) / SSO platform based on OAuth 2.0, OIDC, SAML, and Casbin.
+- **[Permit.io OPAL](https://github.com/permitio/opal)** [![GitHub_Stars](https://img.shields.io/github/stars/permitio/opal?style=social&color=white)](https://github.com/permitio/opal/stargazers) — Real-time policy and data administration synchronizing distributed OPA and Cedar instances across API gateways.
+- **[KrakenD](https://github.com/krakend/krakend-ce)** [![GitHub_Stars](https://img.shields.io/github/stars/krakend/krakend-ce?style=social&color=white)](https://github.com/krakend/krakend-ce/stargazers) — Stateless, ultra-fast open-source API gateway supporting JWT validation, JWK rotation, and claim-based routing.
+- **[SPIFFE / SPIRE](https://github.com/spiffe/spire)** [![GitHub_Stars](https://img.shields.io/github/stars/spiffe/spire?style=social&color=white)](https://github.com/spiffe/spire/stargazers) — Cryptographic workload identity attestation enabling secretless mTLS service-to-service API authentication.
 
 
 
