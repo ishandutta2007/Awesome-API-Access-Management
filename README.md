@@ -2,7 +2,7 @@
 
 # Awesome API Access Management
 
-## Top API Access Management & Zero-Trust Authorization Ecosystem
+## 🔐 Top API Access Management & Zero-Trust Authorization Ecosystem
 
 **Curated List of Enterprise SaaS Platforms & Open-Source GitHub Projects**  
 *Focused on API Authentication & Authorization, OAuth 2.1 / OIDC Token Enforcement, Policy-as-Code (RBAC / ABAC / ReBAC), and Zero-Trust API Gateways*  
@@ -24,7 +24,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Table of Contents
+## 📋 Table of Contents
 
 - [SaaS/Hosted Platforms](#saashosted-platforms)
 
@@ -36,11 +36,11 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Sector Overview & Market Dynamics
+## 📊 Sector Overview & Market Dynamics
 
 The global API management and access security market is estimated at **$8B–$10B+**, driven by microservices adoption, zero-trust architectures, and AI agent/MCP API proliferation. The sector is **moderately fragmented**, balancing large cloud hyperscalers and enterprise IAM incumbents (AWS, Google Cloud, Salesforce/MuleSoft, Okta) with specialized, developer-first API gateways and fine-grained authorization vendors (Kong, Permit.io, Cerbos).
 
-## SaaS/Hosted Platforms
+## ☁️ SaaS/Hosted Platforms
 
 | Product | Description | Pricing | Free Tier Limit | Company Size (Revenue / Valuation) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -57,7 +57,7 @@ The global API management and access security market is estimated at **$8B–$10
 
 
 
-## Open-Source GitHub Projects
+## 🛠️ Open-Source GitHub Projects
 
 - **[Kong Gateway (Open-Source)](https://github.com/Kong/kong)** [![GitHub stars](https://img.shields.io/github/stars/Kong/kong?style=social&color=white)](https://github.com/Kong/kong/stargazers)  
   Cloud-native, high-performance open-source API gateway featuring extensible authentication, JWT, ACL, key-auth, rate-limiting, and mTLS security plugins.
@@ -110,7 +110,7 @@ The global API management and access security market is estimated at **$8B–$10
 - **[Gravitee Access Management & Gateway](https://github.com/gravitee-io/gravitee-api-management)** [![GitHub stars](https://img.shields.io/github/stars/gravitee-io/gravitee-api-management?style=social&color=white)](https://github.com/gravitee-io/gravitee-api-management/stargazers)  
   Open-source OAuth2/OIDC authorization server and API gateway providing centralized identity brokering, multi-factor authentication, and granular API security policies.
 
-### Additional Strong Open-Source Options
+### 🚀 Additional Strong Open-Source Options
 
 - **[Envoy Proxy (`ext_authz`)](https://github.com/envoyproxy/envoy)** [![GitHub stars](https://img.shields.io/github/stars/envoyproxy/envoy?style=social&color=white)](https://github.com/envoyproxy/envoy/stargazers) — Cloud-native L7 API edge/mesh proxy with native gRPC/HTTP external authorization filters.
 - **[Dex](https://github.com/dexidp/dex)** [![GitHub stars](https://img.shields.io/github/stars/dexidp/dex?style=social&color=white)](https://github.com/dexidp/dex/stargazers) — Federated OpenID Connect (OIDC) provider that acts as a portal to other identity providers.
@@ -125,7 +125,7 @@ The global API management and access security market is estimated at **$8B–$10
 
 
 
-## How to Contribute
+## 🤝 How to Contribute
 
 
 
@@ -143,7 +143,7 @@ Star the repo if you find it useful!
 
 
 
-## Disclaimer
+## ⚠️ Disclaimer
 
 
 
