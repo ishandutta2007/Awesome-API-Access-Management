@@ -40,6 +40,10 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
+## Sector Overview & Market Dynamics
+
+The global API management and access security market is estimated at **$8B–$10B+**, driven by microservices adoption, zero-trust architectures, and AI agent/MCP API proliferation. The sector is **moderately fragmented**, balancing large cloud hyperscalers and enterprise IAM incumbents (AWS, Google Cloud, Salesforce/MuleSoft, Okta) with specialized, developer-first API gateways and fine-grained authorization vendors (Kong, Permit.io, Cerbos).
+
 ## SaaS/Hosted Platforms
 
 | Product | Description | Pricing | Free Tier Limit | Company Size (Revenue / Valuation) |
